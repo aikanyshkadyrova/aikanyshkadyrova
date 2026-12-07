@@ -1,15 +1,15 @@
 # Hi, I'm Aikanysh Kadyrova 👋
 
-Computer Science student (group COMCEH-25) interested in backend development and data analytics.
+Cybersecurity student at International Alatoo University (group COMCEH-25), interested in network security and databases.
 
 ## 🛠 Skills
 - **Languages:** C++, SQL
 - **Databases:** PostgreSQL
-- **Tools:** Git, Nmap
-- **Currently learning:** Git & GitHub, REST API, Python, Power BI
+- **Tools:** Git, GitHub
+- **Currently learning:** Python, Linux
 
 ## 📚 Education
-Computer Science student, 2025 – present
+B.Sc. Cybersecurity, International Alatoo University, 2025 – 2029
 
 ## 📫 Contact
-- LinkedIn:https://www.linkedin.com/in/aikanysh-kadyrova
+- LinkedIn: https://www.linkedin.com/in/aikanysh-kadyrova
