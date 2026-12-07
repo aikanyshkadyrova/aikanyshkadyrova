@@ -13,4 +13,4 @@ Computer Science student, 2025 – present
 
 ## 📫 Contact
 - LinkedIn: (link will be added)
-- Email: (your email)
+- Email:aikanysh.kadyrova@alatoo.edu.kg
