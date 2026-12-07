@@ -12,5 +12,4 @@ Computer Science student (group COMCEH-25) interested in backend development and
 Computer Science student, 2025 – present
 
 ## 📫 Contact
-- LinkedIn: (link will be added)
-- Email:aikanysh.kadyrova@alatoo.edu.kg
+- LinkedIn:https://www.linkedin.com/in/aikanysh-kadyrova
